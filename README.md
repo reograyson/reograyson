@@ -9,14 +9,6 @@ Reo — final-year IT student with a big interest in AI, Data & Software
 reo@github:~$ cat about_me.txt
 > I love making fun projects
 > Currently exploring LLM apps & agents, computer vision, and AI-powered automation
-> Learning: RAG pipelines, fine-tuning, model deployment (MLOps)
-> Digitalization trainee by day, AI researcher by night
-
-reo@github:~$ cat education.txt
-> B.Sc. Information Technology — Rangsit University (Dec 2026)
-
-reo@github:~$ echo $STATUS
-> Open to AI / ML / SW / Digitalization engineering opportunities from early 2027
 ```
 
 ```console
